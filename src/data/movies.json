@@ -1,0 +1,35 @@
+[
+  {
+    "imdbId": "tt0110357",
+    "title": "The Lion King",
+    "year": 1994,
+    "rating": 4.25,
+    "imageUrl":
+      "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2025/02/13085745/sKCr78MXSLixwmZ8DyJLrpMsd15-scaled.jpg",
+    "description":
+      "A young lion prince is cast out of his pride by his cruel uncle, who claims he killed his father. While the uncle rules with an iron paw, the prince grows up beyond the Savannah, living by a philosophy: No worries for the rest of your days. But when his past comes to haunt him, the young prince must decide his fate: Will he remain an outcast or face his demons and become what he needs to be?",
+    "vidlink": "https://www.youtube.com/watch?v=lFzVJEksoDY"
+  },
+  {
+    "imdbId": "tt2294629",
+    "title": "Frozen",
+    "year": 2013,
+    "rating": 3.75,
+    "imageUrl":
+      "https://lumiere-a.akamaihd.net/v1/images/p_frozen_18373_3131259c.jpeg",
+    "description":
+      "Fearless optimist Anna teams up with rugged mountain man Kristoff and his loyal reindeer Sven in an epic journey to find Anna's sister Elsa, whose icy powers have trapped the kingdom of Arendelle in eternal winter.",
+    "vidlink": "https://www.youtube.com/watch?v=TbQm5doF_Uc"
+  },
+  {
+    "imdbId": "tt4154796",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "rating": 4.2,
+    "imageUrl":
+      "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_FMjpg_UX1000_.jpg",
+    "description":
+      "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+    "vidlink": "https://www.youtube.com/watch?v=TcMBFSGVi1c"
+  }
+]
